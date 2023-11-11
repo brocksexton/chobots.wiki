@@ -15,13 +15,6 @@ Welcome to the Chobots development wiki! This guide provides information on how 
 * [Prep & Installation](https://github.com/brocksexton/chobots/wiki/Prep-&-Installation)
 * [Building The Game & Server](https://github.com/brocksexton/chobots/wiki/Building-the-source)
 
-### Items & Customization
-* [Creating & Adding Clothing](#blank)
-* [Creating & Adding Player Cards](#blank)
-* [Creating & Adding Badges](#blank)
-* [Creating & Adding Chat Bubbles](#blank)
-* [Creating & Adding NameTag Colours](#blank)
-
 ### Web
 * [Setting Up NGINX](#blank)
 * [Setting Up Website](#blank)
@@ -31,3 +24,19 @@ Welcome to the Chobots development wiki! This guide provides information on how 
 * [Compiler Issues/Trying to Build the Game](#blank)
 * [Red5 Errors](#blank)
 * [Required Files](#blank)
+
+### Items & Customization
+* [Creating & Adding Clothing](#blank)
+* [Creating & Adding Player Cards](#blank)
+* [Creating & Adding Badges](#blank)
+* [Creating & Adding Chat Bubbles](#blank)
+* [Creating & Adding NameTag Colours](#blank)
+
+### Understanding how the game works
+* [Red5/Server Breakdown](#blank)
+* [Source/Trunk Breakdown](#blank)
+* [Other](#blank)
+
+**DISCLAIMERS:** This Repo and Development wiki is still a work in-progress, the source provided is much older then the source on Chobots.us. We ask that you please refrain from opening Chobots.us issues on this GitHub repo, and to join our [Discord](https://discord.gg/chobots) instead.
+
+If you encounter any issues, or required assistance please open an Issue or Pull Request. Alternatively, you can join the [Discord](https://discord.gg/chobots) for other questions.
