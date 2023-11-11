@@ -12,5 +12,22 @@ Welcome to the Chobots development wiki! This guide provides information on how 
 
 ### Getting Started
 * [Required Files](#blank)
-* [Required Files](#blank)
+* [Prep & Installation](#blank)
+* [Building The Game & Server](#blank)
+
+### Items & Customization
+* [Creating & Adding Clothing](#blank)
+* [Creating & Adding Player Cards](#blank)
+* [Creating & Adding Badges](#blank)
+* [Creating & Adding Chat Bubbles](#blank)
+* [Creating & Adding NameTag Colours](#blank)
+
+### Web
+* [Setting Up NGINX](#blank)
+* [Setting Up Website](#blank)
+* [Setting Up Management Panel](#blank)
+
+### How to start debugging
+* [Compiler Issues/Trying to Build the Game](#blank)
+* [Red5 Errors](#blank)
 * [Required Files](#blank)
