@@ -11,9 +11,9 @@ Welcome to the Chobots development wiki! This guide provides information on how 
 ## Wiki Structure
 
 ### Getting Started
-* [Required Files](#blank)
-* [Prep & Installation](#blank)
-* [Building The Game & Server](#blank)
+* [Required Files](https://github.com/brocksexton/chobots/wiki/Required-Files)
+* [Prep & Installation](https://github.com/brocksexton/chobots/wiki/Prep-&-Installation)
+* [Building The Game & Server](https://github.com/brocksexton/chobots/wiki/Building-the-source)
 
 ### Items & Customization
 * [Creating & Adding Clothing](#blank)
